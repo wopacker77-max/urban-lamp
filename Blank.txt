@@ -1,0 +1,7 @@
+x.com##[data-testid="app-bar-grok-button"]
+x.com##a[href*="/grok"]
+x.com##span:matches-css-before(content:Grok)
+x.com##[data-testid="app-bar-grok-button"]
+x.com##button[aria-label*="Grok"]
+x.com##[data-testid*="ask-grok"]
+||x.com/grok^
